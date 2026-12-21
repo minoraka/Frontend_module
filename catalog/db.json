@@ -1,0 +1,104 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Beam 230",
+      "price": 420,
+      "category": "beam",
+      "inStock": true,
+      "rating": 4.7,
+      "image": "https://placehold.co/400x400/14162b/ffffff?text=Beam+230",
+      "description": "Узкий мощный луч для эффектов в воздухе. Призма и колесо гобо."
+    },
+    {
+      "id": "2",
+      "title": "Beam 295",
+      "price": 560,
+      "category": "beam",
+      "inStock": false,
+      "rating": 4.4,
+      "image": "https://placehold.co/400x400/14162b/ffffff?text=Beam+295",
+      "description": "Более яркий луч для больших площадок."
+    },
+    {
+      "id": "3",
+      "title": "LED Wash 19x15",
+      "price": 380,
+      "category": "wash",
+      "inStock": true,
+      "rating": 4.6,
+      "image": "https://placehold.co/400x400/14162b/ffffff?text=LED+Wash+19x15",
+      "description": "Мягкая равномерная заливка цветом RGBW с зумом."
+    },
+    {
+      "id": "4",
+      "title": "LED Wash 36x10",
+      "price": 310,
+      "category": "wash",
+      "inStock": true,
+      "rating": 4.3,
+      "image": "https://placehold.co/400x400/14162b/ffffff?text=LED+Wash+36x10",
+      "description": "Компактная вращающаяся голова для заливки сцены."
+    },
+    {
+      "id": "5",
+      "title": "LED Spot 200",
+      "price": 690,
+      "category": "spot",
+      "inStock": true,
+      "rating": 4.8,
+      "image": "https://placehold.co/400x400/14162b/ffffff?text=LED+Spot+200",
+      "description": "Чёткое пятно, гобо, фокус и призма."
+    },
+    {
+      "id": "6",
+      "title": "LED Spot 100",
+      "price": 390,
+      "category": "spot",
+      "inStock": false,
+      "rating": 4.2,
+      "image": "https://placehold.co/400x400/14162b/ffffff?text=LED+Spot+100",
+      "description": "Лёгкий спот для клубов и небольших сцен."
+    },
+    {
+      "id": "7",
+      "title": "LED Bar 18x10",
+      "price": 120,
+      "category": "ledbar",
+      "inStock": true,
+      "rating": 4.5,
+      "image": "https://placehold.co/400x400/14162b/ffffff?text=LED+Bar+18x10",
+      "description": "Линейный прибор для подсветки стен и задника."
+    },
+    {
+      "id": "8",
+      "title": "Pixel Bar 12x40",
+      "price": 340,
+      "category": "ledbar",
+      "inStock": true,
+      "rating": 4.6,
+      "image": "https://placehold.co/400x400/14162b/ffffff?text=Pixel+Bar+12x40",
+      "description": "Моторизованный бар с попиксельным управлением."
+    },
+    {
+      "id": "9",
+      "title": "Blinder 2x100",
+      "price": 150,
+      "category": "blinder",
+      "inStock": true,
+      "rating": 4.7,
+      "image": "https://placehold.co/400x400/14162b/ffffff?text=Blinder+2x100",
+      "description": "Тёплый яркий свет в сторону зала."
+    },
+    {
+      "id": "10",
+      "title": "Blinder 4x100",
+      "price": 260,
+      "category": "blinder",
+      "inStock": false,
+      "rating": 4.5,
+      "image": "https://placehold.co/400x400/14162b/ffffff?text=Blinder+4x100",
+      "description": "Четыре ячейки для крупных концертов."
+    }
+  ]
+}

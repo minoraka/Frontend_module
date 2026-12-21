@@ -1,0 +1,15 @@
+:root { --ink: #14162b; --accent: #4f46e5; --line: #e3e5f0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, sans-serif; background: #f5f6fb; color: var(--ink); line-height: 1.5; }
+main { max-width: 1040px; margin: 0 auto; padding: 48px 24px; }
+h1 { font-size: clamp(30px, 5vw, 46px); letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 28px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+button, .back { display: inline-block; padding: 10px 20px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--ink); font: inherit; font-weight: 600; text-decoration: none; text-transform: capitalize; cursor: pointer; transition: background .2s, border-color .2s; }
+button:hover, .back:hover { border-color: var(--accent); }
+button.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 24px; }
+.product { display: flex; flex-wrap: wrap; gap: 40px; margin-top: 28px; padding: 28px; background: #fff; border-radius: 28px; box-shadow: 0 20px 50px rgba(40, 40, 100, .08); }
+.product img { width: 100%; max-width: 420px; align-self: flex-start; border-radius: 18px; }
+.product > div { flex: 1; min-width: 240px; }
+.product h2 { font-size: 32px; margin: 0 0 8px; }
